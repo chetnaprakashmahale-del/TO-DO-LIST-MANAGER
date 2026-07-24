@@ -1,0 +1,25 @@
+[
+    {
+        "title": "complete module 1",
+        "done": false
+    },
+    {
+        "title": "revision of python",
+        "done": false
+    },
+    {
+        "title": "learn new interview question",
+        "done": false
+    },
+    {
+        "title": "do project of internship",
+        "done": true
+    }
+
+    {
+    "title": "Complete Flask Project",
+    "done": false,
+    "tag": "Internship",
+    "due_date": "2026-07-30"
+}
+]
